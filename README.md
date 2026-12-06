@@ -20,18 +20,19 @@ npm run preview
 ## Android download
 
 The Android buttons download the current preview APK from the
-[Aasai Talk Android 1.0.0 build 12 prerelease](https://github.com/antonyccspl/aasai-talk-landing/releases/tag/android-preview-1.0.0-build-12).
+[Aasai Talk Android 1.0.0 build 13 prerelease](https://github.com/antonyccspl/aasai-talk-landing/releases/tag/android-preview-1.0.0-build-13).
 The APK is about 212 MB, so it is hosted as a GitHub Release asset rather than
 committed to the repository or bundled into Vercel. The matching local copy in
 `public/apk/aasai-talk.apk` is intentionally ignored by Git.
 
-The current landing page APK has SHA-256
-`EF7B3787DBFEDB10A9E0B78D0B6ED835320A23E2364AA339C49A36A4C732118F`.
-This APK reports Android versionCode 5 and connects to the v1.1 backend. It is
-for preview use only and is not a Play Store production release.
-To publish a replacement build, upload it as `aasai-talk.apk` to a new GitHub
-Release and update `APK_DOWNLOAD_URL` in `src/App.jsx`. Label preview builds as
-prereleases and do not mark them as the latest production release.
+The current landing page APK (`aasai-talk.apk`) has SHA-256
+`26089BBA11DEE42129204B779C60075F13B4AC7309702335FC955945A765FC0C`.
+This APK reports Android versionCode 6 and connects to the v1.1 backend using
+the current publishable key. It is for preview use only and is not a Play Store
+production release.
+To publish a replacement build, upload it to a new GitHub Release and update
+`APK_DOWNLOAD_URL` in `src/App.jsx` to match its asset filename. Label preview
+builds as prereleases and do not mark them as the latest production release.
 
 The existing web app link is configured in `src/App.jsx`.
 
