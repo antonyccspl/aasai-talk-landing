@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import "./App.css";
 
-const WEB_APP_URL = "https://aasai-talk.vercel.app/";
+  "https://github.com/antonyccspl/aasai-talk-landing/releases/download/android-preview-1.0.0-build-14/aasai-talk.apk";
 const APK_DOWNLOAD_URL =
   "https://github.com/antonyccspl/aasai-talk-landing/releases/download/android-preview-1.0.0-build-14/aasai-talk.apk";
 const COPYRIGHT_YEAR = new Date().getFullYear();
