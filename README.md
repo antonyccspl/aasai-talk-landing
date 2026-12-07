@@ -20,14 +20,14 @@ npm run preview
 ## Android download
 
 The Android buttons download the current preview APK from the
-[Aasai Talk Android 1.0.0 build 13 prerelease](https://github.com/antonyccspl/aasai-talk-landing/releases/tag/android-preview-1.0.0-build-13).
+[Aasai Talk Android 1.0.0 build 14 prerelease](https://github.com/antonyccspl/aasai-talk-landing/releases/tag/android-preview-1.0.0-build-14).
 The APK is about 212 MB, so it is hosted as a GitHub Release asset rather than
 committed to the repository or bundled into Vercel. The matching local copy in
 `public/apk/aasai-talk.apk` is intentionally ignored by Git.
 
 The current landing page APK (`aasai-talk.apk`) has SHA-256
-`26089BBA11DEE42129204B779C60075F13B4AC7309702335FC955945A765FC0C`.
-This APK reports Android versionCode 6 and connects to the v1.1 backend using
+`999881E87653B9F85A0FBEB3A5BF45C5BC958A6B6959877D32E33216770BC41E`.
+This APK reports Android versionCode 8 and connects to the v1.1 backend using
 the current publishable key. It is for preview use only and is not a Play Store
 production release.
 To publish a replacement build, upload it to a new GitHub Release and update
