@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import "./App.css";
+import { FAQ_SCHEMA, FaqSection, HostSection, InstallSteps, MobileCta, PricingSection, SafetySection } from "./Sections.jsx";
 const WEB_APP_URL = "https://aasai-talk.vercel.app/";
   
 const APK_DOWNLOAD_URL =
@@ -90,8 +91,10 @@ function App() {
           </button>
           <nav id="main-navigation" className={menuOpen ? "main-nav main-nav--open" : "main-nav"} aria-label="Main navigation">
             <a href="#discover" onClick={closeMenu}>Discover</a>
-            <a href="#how-it-works" onClick={closeMenu}>How it works</a>
-            <a href="#get-started" onClick={closeMenu}>Get started</a>
+            <a href="#pricing" onClick={closeMenu}>Pricing</a>
+            <a href="#safety" onClick={closeMenu}>Safety</a>
+            <a href="#become-a-host" onClick={closeMenu}>Become a Host</a>
+            <a href="#faq" onClick={closeMenu}>FAQ</a>
             <a
               className="button button--nav"
               href={WEB_APP_URL}
@@ -277,6 +280,10 @@ function App() {
           </div>
         </section>
 
+        <PricingSection webAppUrl={WEB_APP_URL} />
+        <SafetySection />
+        <HostSection webAppUrl={WEB_APP_URL} />
+
         <section className="platform-section" id="get-started">
           <div className="container platform-card">
             <div className="platform-card__content">
@@ -294,6 +301,7 @@ function App() {
                 )}
               </div>
               <p className="platform-card__note">iPhone and iPad users can use the web app. An Android APK cannot be installed on iOS.</p>
+              {APK_DOWNLOAD_URL && <InstallSteps />}
             </div>
             <div className="platform-visual" aria-hidden="true">
               <div className="platform-visual__orbit platform-visual__orbit--outer" />
@@ -305,6 +313,9 @@ function App() {
             </div>
           </div>
         </section>
+
+        <FaqSection />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_SCHEMA) }} />
 
         <section className="closing-section">
           <div className="container closing-inner">
@@ -321,7 +332,8 @@ function App() {
             <p>Talk closer. Find your next conversation with Aasai Talk.</p>
           </div>
           <div className="footer-links">
-            <div><span>EXPLORE</span><a href="#discover">Discover</a><a href="#how-it-works">How it works</a></div>
+            <div><span>EXPLORE</span><a href="#discover">Discover</a><a href="#how-it-works">How it works</a><a href="#pricing">Pricing</a><a href="#safety">Safety</a></div>
+            <div><span>COMMUNITY</span><a href="#become-a-host">Become a Host</a><a href="#faq">FAQ</a></div>
             <div><span>GET STARTED</span><a href={WEB_APP_URL} target="_blank" rel="noreferrer">Open web app <ArrowIcon diagonal /></a><a href={APK_DOWNLOAD_URL} download>Download Android APK</a></div>
             <div><span>INFORMATION</span><a href={`${WEB_APP_URL}settings/policies/privacy`} target="_blank" rel="noreferrer">Privacy policy <ArrowIcon diagonal /></a><a href={`${WEB_APP_URL}settings/policies/terms`} target="_blank" rel="noreferrer">Terms of use <ArrowIcon diagonal /></a></div>
           </div>
@@ -331,6 +343,7 @@ function App() {
           <span>Made for conversations that bring us closer.</span>
         </div>
       </footer>
+      <MobileCta webAppUrl={WEB_APP_URL} apkUrl={APK_DOWNLOAD_URL} />
     </div>
   );
 }

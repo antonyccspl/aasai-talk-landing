@@ -1,0 +1,198 @@
+/* New landing sections + readability pass. Loaded after App.css. */
+
+/* ---------- Readability: lift tiny type to comfortable sizes ---------- */
+.announcement { font-size: 12.5px; letter-spacing: 0.03em; }
+.main-nav > a:not(.button) { font-size: 14.5px; }
+.button { font-size: 15px; }
+.button--nav { font-size: 14px; }
+.eyebrow { font-size: 12px; letter-spacing: 0.14em; }
+.hero h1 { letter-spacing: -0.045em; }
+.section-heading h2, .how-copy h2, .platform-card h2 { letter-spacing: -0.04em; }
+.hero-copy__body { font-size: 17px; line-height: 1.65; }
+.hero-note { font-size: 13.5px; }
+.hero-note__check { font-size: 11px; }
+.hero-bottom { font-size: 11px; }
+.hero-bottom__caption { font-size: 11px; }
+.values-strip p { font-size: 14.5px; }
+.values-strip p span { font-size: 12px; }
+.section-heading__aside { font-size: 16px; line-height: 1.6; }
+.feature-number { font-size: 11px; }
+.feature-card h3 { font-size: 21px; letter-spacing: -0.02em; }
+.feature-card > p { font-size: 15px; line-height: 1.6; }
+.feature-card__link { font-size: 13px; }
+.how-copy__body { font-size: 16.5px; line-height: 1.65; }
+.step h3 { font-size: 19px; letter-spacing: -0.02em; }
+.step__number { font-size: 13px; }
+.step p { font-size: 15px; line-height: 1.55; }
+.platform-card__content > p:not(.eyebrow):not(.platform-card__note) { font-size: 16.5px; line-height: 1.6; }
+.platform-card__note { font-size: 13px; }
+.closing-inner p { font-size: 21px; }
+.closing-inner > a { font-size: 14.5px; }
+.footer-brand > p { font-size: 14px; line-height: 1.6; }
+.footer-links > div > span { font-size: 11px; }
+.footer-links a { font-size: 14px; }
+.footer-bottom { font-size: 13px; }
+
+/* ---------- Shared bits ---------- */
+.section-intro { max-width: 720px; margin: 0 auto 48px; text-align: center; }
+.section-intro .eyebrow { justify-content: center; }
+.section-intro h2 {
+  margin-bottom: 16px;
+  font-size: clamp(34px, 4vw, 48px);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1.12;
+}
+.section-intro h2 span { color: var(--coral); }
+.section-intro > p:last-child { color: var(--muted); font-size: 16.5px; line-height: 1.65; margin: 0; }
+.section-intro--left { margin: 0; text-align: left; }
+.section-intro--left .eyebrow { justify-content: flex-start; }
+.tick { width: 18px; height: 18px; flex-shrink: 0; stroke: var(--coral); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.glyph { width: 22px; height: 22px; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.text-link { color: var(--coral); font-weight: 700; text-decoration: none; }
+.text-link:hover { text-decoration: underline; }
+.fine-print { margin: 22px 0 0; color: var(--muted); font-size: 13px; text-align: center; }
+
+/* ---------- Pricing ---------- */
+.pricing-section { background: linear-gradient(180deg, var(--paper), #fbf1f2); }
+.price-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; align-items: stretch; }
+.price-card {
+  position: relative;
+  display: flex; flex-direction: column; gap: 6px;
+  padding: 30px 28px;
+  border: 1px solid var(--line); border-radius: 24px;
+  background: #fff;
+  box-shadow: 0 1px 2px rgb(56 32 53 / 4%), 0 18px 40px -26px rgb(56 32 53 / 28%);
+}
+.price-card h3 { margin: 12px 0 0; font-size: 20px; letter-spacing: -0.02em; }
+.price-card__icon {
+  display: grid; place-items: center; width: 48px; height: 48px; border-radius: 15px;
+  background: #fcecef; color: var(--coral);
+}
+.price-card__rate { margin: 4px 0 14px; color: var(--muted); font-size: 16px; }
+.price-card__rate strong { color: var(--ink); font-family: Manrope, sans-serif; font-size: 46px; font-weight: 800; letter-spacing: -0.04em; margin-right: 4px; }
+.price-card__rate small { font-size: 14px; }
+.price-card__lead { margin: 4px 0 14px; color: var(--muted); font-size: 15px; line-height: 1.55; }
+.price-card ul { display: grid; gap: 11px; margin: 0 0 6px; padding: 18px 0 0; border-top: 1px solid var(--line); list-style: none; }
+.price-card li { display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.45; }
+.price-card .text-link { margin-top: auto; padding-top: 14px; }
+.price-card--featured { background: var(--plum); border-color: var(--plum); color: #fff; box-shadow: 0 26px 50px -24px rgb(56 32 53 / 60%); }
+.price-card--featured .price-card__icon { background: rgb(255 255 255 / 10%); color: #ffb3c1; }
+.price-card--featured .price-card__rate, .price-card--featured .price-card__rate small { color: #e5cfd9; }
+.price-card--featured .price-card__rate strong { color: #fff; }
+.price-card--featured ul { border-color: rgb(255 255 255 / 14%); }
+.price-card--featured .tick { stroke: #ffb3c1; }
+.price-card__badge {
+  position: absolute; top: 22px; right: 22px;
+  padding: 5px 11px; border-radius: 999px;
+  background: rgb(255 255 255 / 12%); color: #ffd6de; font-size: 12px; font-weight: 700;
+}
+
+/* ---------- Safety ---------- */
+.safety-grid { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: 56px; align-items: center; }
+.safety-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.safety-item {
+  display: grid; gap: 14px; padding: 24px;
+  border: 1px solid var(--line); border-radius: 20px; background: #fff;
+}
+.safety-item__icon { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 13px; background: #e9f8ef; color: #1f7a4f; }
+.safety-item h3 { margin: 0 0 6px; font-size: 17px; letter-spacing: -0.01em; }
+.safety-item p { margin: 0; color: var(--muted); font-size: 14.5px; line-height: 1.55; }
+
+/* ---------- Become a Host ---------- */
+.host-section { padding-top: 0; }
+.host-card {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; align-items: center;
+  padding: 56px;
+  border-radius: 32px;
+  background:
+    radial-gradient(ellipse at 90% 0%, rgb(200 62 89 / 38%), transparent 50%),
+    radial-gradient(ellipse at 0% 100%, rgb(122 70 140 / 35%), transparent 55%),
+    var(--plum);
+  color: #fff;
+}
+.host-card h2 { margin-bottom: 16px; font-size: clamp(32px, 3.6vw, 44px); font-weight: 700; letter-spacing: -0.04em; line-height: 1.12; }
+.host-card h2 span { color: #f5b3c0; }
+.host-card__body { margin-bottom: 26px; color: #ead8e1; font-size: 16.5px; line-height: 1.65; }
+.host-card .eyebrow { color: #e7b9c8; }
+.host-steps { display: grid; gap: 14px; margin: 0; padding: 0; list-style: none; counter-reset: host; }
+.host-steps li {
+  position: relative; display: grid; gap: 4px;
+  padding: 20px 22px 20px 72px;
+  border: 1px solid rgb(255 255 255 / 12%); border-radius: 18px; background: rgb(255 255 255 / 6%);
+  counter-increment: host;
+}
+.host-steps li::before {
+  content: counter(host);
+  position: absolute; left: 22px; top: 20px;
+  display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%;
+  background: #fff; color: var(--plum); font-family: Manrope, sans-serif; font-weight: 800;
+}
+.host-steps b { font-size: 17px; }
+.host-steps span { color: #dcc6d1; font-size: 14.5px; line-height: 1.55; }
+
+/* ---------- Install steps ---------- */
+.install-steps { margin-top: 22px; padding: 18px 20px; border: 1px dashed #dcc2c9; border-radius: 16px; background: rgb(255 255 255 / 55%); }
+.install-steps__title { margin: 0 0 10px; font-weight: 700; font-size: 14.5px; }
+.install-steps ol { display: grid; gap: 8px; margin: 0; padding-left: 20px; color: var(--muted); font-size: 14px; line-height: 1.5; }
+.install-steps b { color: var(--ink); }
+
+/* ---------- FAQ ---------- */
+.faq-section { background: #fff; border-top: 1px solid var(--line); }
+.faq-grid { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: 56px; align-items: start; }
+.faq-list { display: grid; gap: 10px; }
+.faq-item { border: 1px solid var(--line); border-radius: 16px; background: var(--paper); transition: background 160ms ease, border-color 160ms ease; }
+.faq-item.is-open { background: #fff; border-color: #e6cfd5; box-shadow: 0 14px 30px -24px rgb(56 32 53 / 40%); }
+.faq-item h3 { margin: 0; }
+.faq-item button {
+  display: flex; width: 100%; min-height: 60px; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 16px 20px; border: 0; background: none; color: var(--ink);
+  font: 700 16px Manrope, sans-serif; text-align: left; cursor: pointer;
+}
+.faq-item__sign { position: relative; width: 26px; height: 26px; flex-shrink: 0; border-radius: 50%; background: #fcecef; }
+.faq-item__sign::before, .faq-item__sign::after {
+  content: ""; position: absolute; left: 50%; top: 50%; width: 11px; height: 2px; border-radius: 2px;
+  background: var(--coral); transform: translate(-50%, -50%); transition: transform 180ms ease;
+}
+.faq-item__sign::after { transform: translate(-50%, -50%) rotate(90deg); }
+.faq-item.is-open .faq-item__sign::after { transform: translate(-50%, -50%) rotate(0deg); }
+.faq-item__answer p { margin: 0; padding: 0 20px 18px; color: var(--muted); font-size: 15px; line-height: 1.65; }
+
+/* ---------- Sticky mobile CTA ---------- */
+.mobile-cta { display: none; }
+
+@media (max-width: 900px) {
+  .price-grid { grid-template-columns: minmax(0, 1fr); max-width: 520px; margin-inline: auto; }
+  .safety-grid, .faq-grid, .host-card { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+  .host-card { padding: 40px 28px; }
+}
+
+@media (max-width: 640px) {
+  .section-intro { margin-bottom: 32px; }
+  .section-intro h2 { font-size: 32px; }
+  .safety-list { grid-template-columns: minmax(0, 1fr); }
+  .host-card { padding: 32px 20px; border-radius: 24px; }
+  .host-steps li { padding: 18px 18px 18px 64px; }
+  .host-steps li::before { left: 18px; top: 18px; }
+  .faq-item button { font-size: 15px; padding: 14px 16px; }
+  .faq-item__answer p { padding: 0 16px 16px; }
+  .hero-copy__body { font-size: 16px; }
+  .feature-card > p, .step p { font-size: 14.5px; }
+  .footer-bottom { font-size: 12.5px; }
+
+  .mobile-cta {
+    position: fixed; z-index: 30; left: 0; right: 0; bottom: 0;
+    display: grid; grid-template-columns: 1fr auto; gap: 10px;
+    padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+    background: rgb(255 250 247 / 94%);
+    backdrop-filter: blur(10px);
+    border-top: 1px solid var(--line);
+  }
+  .mobile-cta .button { min-height: 48px; }
+  .site-footer { padding-bottom: 84px; }
+}
+
+/* Footer now has four link columns. */
+@media (min-width: 901px) {
+  .footer-links { grid-template-columns: repeat(4, minmax(110px, 1fr)); gap: 40px; }
+}
