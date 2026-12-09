@@ -2,8 +2,8 @@
 
 :root {
   font-family: "DM Sans", sans-serif;
-  color: #281c27;
-  background: #fffaf7;
+  color: #1b172d;
+  background: #f8f7ff;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -11,14 +11,14 @@
   font-optical-sizing: auto;
   font-weight: 400;
 
-  --ink: #281c27;
-  --muted: #766871;
-  --paper: #fffaf7;
-  --coral: #c83e59;
-  --coral-dark: #a82d49;
-  --plum: #382035;
+  --ink: #1b172d;
+  --muted: #67627c;
+  --paper: #f8f7ff;
+  --coral: #d4328e;
+  --coral-dark: #b02574;
+  --plum: #1e1642;
   --mint: #a7f2c8;
-  --line: #eee2e1;
+  --line: #e3e1ee;
 }
 
 * {
@@ -57,11 +57,11 @@ a {
 
 ::selection {
   color: var(--ink);
-  background: #f5c5ce;
+  background: #f5c5e0;
 }
 
 :focus-visible {
-  outline: 3px solid #ed8596;
+  outline: 3px solid #ed85c0;
   outline-offset: 4px;
 }
 

@@ -54,7 +54,7 @@
 .fine-print { margin: 22px 0 0; color: var(--muted); font-size: 13px; text-align: center; }
 
 /* ---------- Pricing ---------- */
-.pricing-section { background: linear-gradient(180deg, var(--paper), #fbf1f2); }
+.pricing-section { background: linear-gradient(180deg, var(--paper), #f3f1fb); }
 .price-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; align-items: stretch; }
 .price-card {
   position: relative;
@@ -62,12 +62,12 @@
   padding: 30px 28px;
   border: 1px solid var(--line); border-radius: 24px;
   background: #fff;
-  box-shadow: 0 1px 2px rgb(56 32 53 / 4%), 0 18px 40px -26px rgb(56 32 53 / 28%);
+  box-shadow: 0 1px 2px rgb(30 22 66 / 4%), 0 18px 40px -26px rgb(30 22 66 / 28%);
 }
 .price-card h3 { margin: 12px 0 0; font-size: 20px; letter-spacing: -0.02em; }
 .price-card__icon {
   display: grid; place-items: center; width: 48px; height: 48px; border-radius: 15px;
-  background: #fcecef; color: var(--coral);
+  background: #efecfc; color: var(--coral);
 }
 .price-card__rate { margin: 4px 0 14px; color: var(--muted); font-size: 16px; }
 .price-card__rate strong { color: var(--ink); font-family: Manrope, sans-serif; font-size: 46px; font-weight: 800; letter-spacing: -0.04em; margin-right: 4px; }
@@ -76,16 +76,16 @@
 .price-card ul { display: grid; gap: 11px; margin: 0 0 6px; padding: 18px 0 0; border-top: 1px solid var(--line); list-style: none; }
 .price-card li { display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.45; }
 .price-card .text-link { margin-top: auto; padding-top: 14px; }
-.price-card--featured { background: var(--plum); border-color: var(--plum); color: #fff; box-shadow: 0 26px 50px -24px rgb(56 32 53 / 60%); }
-.price-card--featured .price-card__icon { background: rgb(255 255 255 / 10%); color: #ffb3c1; }
-.price-card--featured .price-card__rate, .price-card--featured .price-card__rate small { color: #e5cfd9; }
+.price-card--featured { background: var(--plum); border-color: var(--plum); color: #fff; box-shadow: 0 26px 50px -24px rgb(30 22 66 / 60%); }
+.price-card--featured .price-card__icon { background: rgb(255 255 255 / 10%); color: #ffb3de; }
+.price-card--featured .price-card__rate, .price-card--featured .price-card__rate small { color: #cec8ed; }
 .price-card--featured .price-card__rate strong { color: #fff; }
 .price-card--featured ul { border-color: rgb(255 255 255 / 14%); }
-.price-card--featured .tick { stroke: #ffb3c1; }
+.price-card--featured .tick { stroke: #ffb3de; }
 .price-card__badge {
   position: absolute; top: 22px; right: 22px;
   padding: 5px 11px; border-radius: 999px;
-  background: rgb(255 255 255 / 12%); color: #ffd6de; font-size: 12px; font-weight: 700;
+  background: rgb(255 255 255 / 12%); color: #ffd6ed; font-size: 12px; font-weight: 700;
 }
 
 /* ---------- Safety ---------- */
@@ -95,7 +95,7 @@
   display: grid; gap: 14px; padding: 24px;
   border: 1px solid var(--line); border-radius: 20px; background: #fff;
 }
-.safety-item__icon { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 13px; background: #e9f8ef; color: #1f7a4f; }
+.safety-item__icon { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 13px; background: #ebe9f8; color: #1f7a4f; }
 .safety-item h3 { margin: 0 0 6px; font-size: 17px; letter-spacing: -0.01em; }
 .safety-item p { margin: 0; color: var(--muted); font-size: 14.5px; line-height: 1.55; }
 
@@ -106,15 +106,15 @@
   padding: 56px;
   border-radius: 32px;
   background:
-    radial-gradient(ellipse at 90% 0%, rgb(200 62 89 / 38%), transparent 50%),
-    radial-gradient(ellipse at 0% 100%, rgb(122 70 140 / 35%), transparent 55%),
+    radial-gradient(ellipse at 90% 0%, rgb(212 50 142 / 38%), transparent 50%),
+    radial-gradient(ellipse at 0% 100%, rgb(88 70 140 / 35%), transparent 55%),
     var(--plum);
   color: #fff;
 }
 .host-card h2 { margin-bottom: 16px; font-size: clamp(32px, 3.6vw, 44px); font-weight: 700; letter-spacing: -0.04em; line-height: 1.12; }
-.host-card h2 span { color: #f5b3c0; }
-.host-card__body { margin-bottom: 26px; color: #ead8e1; font-size: 16.5px; line-height: 1.65; }
-.host-card .eyebrow { color: #e7b9c8; }
+.host-card h2 span { color: #f5b3d8; }
+.host-card__body { margin-bottom: 26px; color: #d7d2f0; font-size: 16.5px; line-height: 1.65; }
+.host-card .eyebrow { color: #e7b9d3; }
 .host-steps { display: grid; gap: 14px; margin: 0; padding: 0; list-style: none; counter-reset: host; }
 .host-steps li {
   position: relative; display: grid; gap: 4px;
@@ -129,10 +129,10 @@
   background: #fff; color: var(--plum); font-family: Manrope, sans-serif; font-weight: 800;
 }
 .host-steps b { font-size: 17px; }
-.host-steps span { color: #dcc6d1; font-size: 14.5px; line-height: 1.55; }
+.host-steps span { color: #c4bde5; font-size: 14.5px; line-height: 1.55; }
 
 /* ---------- Install steps ---------- */
-.install-steps { margin-top: 22px; padding: 18px 20px; border: 1px dashed #dcc2c9; border-radius: 16px; background: rgb(255 255 255 / 55%); }
+.install-steps { margin-top: 22px; padding: 18px 20px; border: 1px dashed #bfb8e6; border-radius: 16px; background: rgb(255 255 255 / 55%); }
 .install-steps__title { margin: 0 0 10px; font-weight: 700; font-size: 14.5px; }
 .install-steps ol { display: grid; gap: 8px; margin: 0; padding-left: 20px; color: var(--muted); font-size: 14px; line-height: 1.5; }
 .install-steps b { color: var(--ink); }
@@ -142,14 +142,14 @@
 .faq-grid { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: 56px; align-items: start; }
 .faq-list { display: grid; gap: 10px; }
 .faq-item { border: 1px solid var(--line); border-radius: 16px; background: var(--paper); transition: background 160ms ease, border-color 160ms ease; }
-.faq-item.is-open { background: #fff; border-color: #e6cfd5; box-shadow: 0 14px 30px -24px rgb(56 32 53 / 40%); }
+.faq-item.is-open { background: #fff; border-color: #cec8ed; box-shadow: 0 14px 30px -24px rgb(30 22 66 / 40%); }
 .faq-item h3 { margin: 0; }
 .faq-item button {
   display: flex; width: 100%; min-height: 60px; align-items: center; justify-content: space-between; gap: 16px;
   padding: 16px 20px; border: 0; background: none; color: var(--ink);
   font: 700 16px Manrope, sans-serif; text-align: left; cursor: pointer;
 }
-.faq-item__sign { position: relative; width: 26px; height: 26px; flex-shrink: 0; border-radius: 50%; background: #fcecef; }
+.faq-item__sign { position: relative; width: 26px; height: 26px; flex-shrink: 0; border-radius: 50%; background: #efecfc; }
 .faq-item__sign::before, .faq-item__sign::after {
   content: ""; position: absolute; left: 50%; top: 50%; width: 11px; height: 2px; border-radius: 2px;
   background: var(--coral); transform: translate(-50%, -50%); transition: transform 180ms ease;
@@ -184,7 +184,7 @@
     position: fixed; z-index: 30; left: 0; right: 0; bottom: 0;
     display: grid; grid-template-columns: 1fr auto; gap: 10px;
     padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
-    background: rgb(255 250 247 / 94%);
+    background: rgb(248 247 255 / 94%);
     backdrop-filter: blur(10px);
     border-top: 1px solid var(--line);
   }
@@ -195,4 +195,34 @@
 /* Footer now has four link columns. */
 @media (min-width: 901px) {
   .footer-links { grid-template-columns: repeat(4, minmax(110px, 1fr)); gap: 40px; }
+}
+
+/* ---------- Brand gradient (matches the app and logo) ---------- */
+:root {
+  --brand-gradient: linear-gradient(100deg, #ec2f98 0%, #6a4cf2 100%);
+  --brand-gradient-light: linear-gradient(100deg, #ff6cc0 0%, #a993ff 100%);
+}
+.button--primary {
+  background: var(--brand-gradient);
+  box-shadow: 0 10px 24px rgb(212 42 140 / 24%);
+}
+.button--primary:hover {
+  background: var(--brand-gradient);
+  filter: brightness(1.06);
+  box-shadow: 0 12px 28px rgb(106 76 242 / 28%);
+}
+.hero h1 span,
+.section-heading h2 span,
+.section-intro h2 span,
+.how-copy h2 span,
+.host-card h2 span {
+  background: var(--brand-gradient);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.hero h1 span,
+.how-copy h2 span,
+.host-card h2 span {
+  background-image: var(--brand-gradient-light);
 }
