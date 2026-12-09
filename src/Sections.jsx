@@ -163,7 +163,7 @@ export function InstallSteps() {
     <div className="install-steps">
       <p className="install-steps__title">Installing on Android</p>
       <ol>
-        <li>Tap <b>Download Android APK</b> and open the file once it finishes.</li>
+        <li>Tap <b>Download app for Android</b>. When it finishes, tap the downloaded file to install.</li>
         <li>If asked, allow your browser to <b>install unknown apps</b>.</li>
         <li>Open Aasai Talk, sign in with your mobile number, and allow notifications so you never miss a call.</li>
       </ol>
@@ -174,7 +174,7 @@ export function InstallSteps() {
 const FAQS = [
   ["Is Aasai Talk free to join?", "Yes. Creating an account and browsing profiles is free. You only use hearts when you’re on an audio or video call."],
   ["How much does a call cost?", "Audio calls use 2 hearts a minute and video calls use 4 hearts a minute. One heart is 10 coins, and you can buy coin packs in the app."],
-  ["Can I use it on iPhone or iPad?", "Yes. Open the web app in Safari — it works in the browser, and you can add it to your home screen. The Android APK is only for Android phones."],
+  ["Can I use it on iPhone or iPad?", "Yes. Open the web app in Safari — it works in the browser, and you can add it to your home screen. The Android app is only for Android phones."],
   ["Who can use Aasai Talk?", "Aasai Talk is only for adults aged 18 and over."],
   ["What if someone makes me uncomfortable?", "End the call, block the person, and report them from their profile or the call screen. Our team reviews every report."],
   ["How do Hosts get paid?", "Hosts earn for each minute of their calls. They can withdraw from ₹100 to a bank account or UPI ID that has been verified."],
@@ -221,7 +221,7 @@ export function MobileCta({ webAppUrl, apkUrl }) {
   return (
     <div className="mobile-cta">
       <a className="button button--primary" href={webAppUrl} target="_blank" rel="noreferrer">Open web app</a>
-      {apkUrl && <a className="button button--outline" href={apkUrl} download>Get APK</a>}
+      {apkUrl && <a className="button button--outline" href={apkUrl} download>Get the app</a>}
     </div>
   );
 }
