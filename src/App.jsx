@@ -3,8 +3,9 @@ import "./App.css";
 import { FAQ_SCHEMA, FaqSection, HostSection, InstallSteps, MobileCta, PricingSection, SafetySection } from "./Sections.jsx";
 const WEB_APP_URL = "https://aasai-talk.vercel.app/";
   
+// Always the newest published Android release, so the link never goes stale.
 const APK_DOWNLOAD_URL =
-  "https://github.com/antonyccspl/aasai-talk-landing/releases/download/android-preview-1.0.0-build-23/aasai-talk.apk";
+  "https://github.com/antonyccspl/aasai-talk-landing/releases/latest/download/aasai-talk.apk";
 const COPYRIGHT_YEAR = new Date().getFullYear();
 
 function ArrowIcon({ diagonal = false }) {

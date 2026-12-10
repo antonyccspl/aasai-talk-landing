@@ -19,6 +19,13 @@ function Glyph({ name }) {
       </>
     ),
     flag: <path d="M5 21V4m0 0h11l-2 4 2 4H5" />,
+    badge: (
+      <>
+        <path d="M12 3 4.5 6v5.6c0 4.4 3.1 8.2 7.5 9.4 4.4-1.2 7.5-5 7.5-9.4V6L12 3Z" />
+        <path d="m8.8 12.2 2.2 2.2 4.4-4.6" />
+      </>
+    ),
+    star: <path d="m12 3.5 2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.9L12 3.5Z" />,
     lock: (
       <>
         <rect x="5" y="10.5" width="14" height="10" rx="2.5" />
@@ -108,6 +115,8 @@ export function SafetySection() {
     { icon: "block", title: "Block anyone", text: "Block a person at any time — even during a call — and they can’t reach you again." },
     { icon: "flag", title: "Report and we review", text: "Reports go to our team, who review them and take action on accounts." },
     { icon: "lock", title: "Your details stay private", text: "Your phone number isn’t shown to other people. Payout details are kept private." },
+    { icon: "badge", title: "Verified Hosts", text: "Every Host’s ID and profile photo are checked by our team before they can take calls." },
+    { icon: "star", title: "Rate every call", text: "After a call you can rate it and tell us what went wrong. Ratings help everyone find great Hosts." },
   ];
   return (
     <section className="section safety-section" id="safety">
@@ -141,16 +150,16 @@ export function HostSection({ webAppUrl }) {
           <p className="eyebrow eyebrow--light"><span className="eyebrow__line" /> BECOME A HOST</p>
           <h2>Love to talk?<br /><span>Earn from your calls.</span></h2>
           <p className="host-card__body">
-            Hosts earn for every minute of an audio or video call, set when they’re available,
-            and withdraw their earnings to their own bank account or UPI ID.
+            Hosts earn ₹5 for every minute of an audio call and ₹10 for every minute of a video call,
+            choose when they’re available, and withdraw their earnings to their own bank account or UPI ID.
           </p>
           <a className="button button--light" href={webAppUrl} target="_blank" rel="noreferrer">
             Apply in the app <span aria-hidden="true">→</span>
           </a>
         </div>
         <ol className="host-steps">
-          <li><b>Apply</b><span>Send your Host application from the app. Our team reviews it and verifies your ID.</span></li>
-          <li><b>Go online</b><span>Switch on audio or video calls whenever you’re free to talk.</span></li>
+          <li><b>Apply</b><span>Send your Host application from the app with your photo, Aadhaar and PAN. Our team reviews it and verifies your ID.</span></li>
+          <li><b>Go online</b><span>Switch on audio or video calls whenever you’re free to talk, and set your usual hours so members know when to find you.</span></li>
           <li><b>Withdraw</b><span>Track your earnings and withdraw from ₹100 to a verified bank account or UPI ID.</span></li>
         </ol>
       </div>
@@ -167,6 +176,14 @@ export function InstallSteps() {
         <li>If asked, allow your browser to <b>install unknown apps</b>.</li>
         <li>Open Aasai Talk, sign in with your mobile number, and allow notifications so you never miss a call.</li>
       </ol>
+      <p className="install-steps__tip">
+        <b>Android says the app is unsafe or blocked?</b> Android shows this for any app that isn’t from the Play Store.
+        Tap <b>More details</b>, then <b>Install anyway</b>.
+      </p>
+      <p className="install-steps__tip">
+        <b>Updating?</b> Download the new version and install it over the old one. Your account, coins and earnings stay as they are.
+        The app also tells you when a new version is ready.
+      </p>
     </div>
   );
 }
@@ -177,7 +194,11 @@ const FAQS = [
   ["Can I use it on iPhone or iPad?", "Yes. Open the web app in Safari — it works in the browser, and you can add it to your home screen. The Android app is only for Android phones."],
   ["Who can use Aasai Talk?", "Aasai Talk is only for adults aged 18 and over."],
   ["What if someone makes me uncomfortable?", "End the call, block the person, and report them from their profile or the call screen. Our team reviews every report."],
-  ["How do Hosts get paid?", "Hosts earn for each minute of their calls. They can withdraw from ₹100 to a bank account or UPI ID that has been verified."],
+  ["Are Hosts verified?", "Yes. Before a Host can take calls, our team checks their ID (Aadhaar and PAN) and reviews their profile photo."],
+  ["What if a call drops or goes wrong?", "Calls are charged for each minute as it starts. If a call dropped or something went wrong, contact Help & support in the app. Our team checks the call and can return the coins to your wallet."],
+  ["Can I get a message when a Host comes online?", "Yes. Open the Host’s profile and tap Notify me when online. We’ll send you a notification when they’re available, at most once every few hours."],
+  ["Is the Android app safe to install?", "Yes. It’s the official Aasai Talk app. Android warns about any app that isn’t from the Play Store. Each release on GitHub lists the file’s SHA-256 checksum, so you can check the download is genuine."],
+  ["How do Hosts get paid?", "Hosts earn ₹5 a minute on audio calls and ₹10 a minute on video calls. They can withdraw from ₹100 to a bank account or UPI ID that has been verified."],
   ["How do I delete my account?", "You can ask to delete your account from Settings in the app. You’ll have a short window to change your mind before it is removed."],
 ];
 
