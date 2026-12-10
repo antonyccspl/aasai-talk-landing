@@ -184,6 +184,11 @@ export function InstallSteps() {
         <b>Updating?</b> Download the new version and install it over the old one. Your account, coins and earnings stay as they are.
         The app also tells you when a new version is ready.
       </p>
+      <p className="install-steps__tip">
+        <b>Phone says “App not installed”?</b> Uninstall the Aasai Talk app that’s already on your phone, then open the
+        downloaded file again. Your account, coins and earnings are safe, and you get them back when you sign in. Also check
+        that you have at least 1 GB of free space.
+      </p>
     </div>
   );
 }
